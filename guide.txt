@@ -1,0 +1,123 @@
+#前端设计
+ui-ux-pro-max UI_UX_Pro_Max 为网站或应用搭配配色、字体和间距，建立统一的设计系统。
+design-taste-frontend Taste_Skill 设计有品牌辨识度的页面，调整版式、字体和动效，减少模板感。
+impeccable Impeccable 审查现有界面，改善视觉层级、响应式布局与无障碍体验。
+web-design-guidelines 网页设计规范 对照 Web 设计规范检查界面代码并标出文件位置。
+taste-brand-mark 品牌标志 设计单色标志、组合字标和网站图标。
+taste-data-picture 数据图形 用有视觉重点的图形讲清数据关系。
+taste-illustrate 插画设计 为页面内容选择插画构图和表现手法。
+taste-image-direction 图片策划 编排本地照片，制定图片裁切、比例和浏览顺序。
+taste-mascot 吉祥物 绘制原创 SVG 品牌角色和不同状态下的系列姿势。
+taste-style-character 角色风格 以角色形象组织页面视觉重点。
+taste-style-index 目录风格 用目录和索引结构展示大量内容。
+taste-style-objects 物件风格 围绕产品实物安排构图与光影。
+taste-style-operations 运营面板 设计适合持续监控和操作的业务界面。
+taste-style-photographic 摄影风格 用摄影图像建立页面氛围和视觉层次。
+taste-style-print 印刷风格 用杂志式排版组织长文与图片。
+taste-style-signal 信号风格 为软件、音频和数据演示设计可观察的操作反馈。
+taste-style-space 场地导览 围绕建筑、场馆和路线组织空间导览与图文布局。
+taste-style-type 字体风格 用字号、字重和节奏构建文字主导的页面。
+taste-style-workspace 工作台 设计高频操作的编辑器、工具栏和工作区。
+#编程开发
+vercel-react-best-practices React_最佳实践 检查 React 和 Next.js 性能，减少重复渲染和请求等待。
+codegraph CodeGraph 查找函数定义、调用链和模块依赖，评估代码修改范围。
+brainstorming 需求梳理 把想法整理成可验证的需求，比较不同实现方案。
+systematic-debugging 系统化调试 复现报错并定位 Bug 根因，验证修复是否有效。
+writing-plans 开发计划 将需求拆分为可执行步骤和具体的验收标准。
+executing-plans 执行计划 按已有计划逐项实现功能并记录验证结果。
+test-driven-development 测试驱动开发 先写失败测试，再实现功能并重构代码。
+using-superpowers Superpowers 在任务开始时判断应选哪些技能，安排工作流程。
+dispatching-parallel-agents 并行任务 将互不依赖的问题交给多个智能体并行处理。
+subagent-driven-development 子智能体开发 逐项分配开发任务并检查需求符合度和代码质量。
+finishing-a-development-branch 分支收尾 检查测试和分支状态，比较合并与保留分支的方案。
+receiving-code-review 处理审查意见 核实代码审查建议，区分应采纳和待确认的反馈。
+requesting-code-review 发起代码审查 在合并前检查实现与需求之间的偏差。
+using-git-worktrees Git_工作树 创建隔离的开发目录，避免改动影响主工作区。
+verification-before-completion 交付验证 运行实际测试，区分已验证结果和待确认事项。
+vercel-composition-patterns React_组件组合 重构复杂组件接口，减少布尔属性和条件分支。
+vercel-react-native-skills React_Native 改善移动应用的列表、动画与渲染性能。
+vercel-react-view-transitions 页面过渡 在 React 中实现视图过渡并兼顾减弱动态效果设置。
+vercel-optimize Vercel_优化 分析 Vercel 项目的资源消耗和优化机会。
+vercel-cli-with-tokens Vercel_CLI 说明如何安全使用 Vercel CLI，避免展示令牌。
+deploy-to-vercel Vercel_部署 核对部署配置和预览发布步骤，实际发布前先确认。
+review 代码审查 调用 Bugbot 或安全审阅助手复核变更和测试缺口。
+review-agent 只读审查 只读审查指定代码差异，按证据列出可操作的缺陷。
+review-bugbot Bugbot_审查 使用 Bugbot 检查代码变更并整理反馈。
+autopilot PR_跟进 整理拉取请求反馈和合并前的待办项。
+split-to-prs 拆分_PR 将较大的改动拆分为便于审查的小批次。
+sdk Codex_SDK 在脚本、应用或持续集成中接入 Codex。
+agent-sdk-create-agent 智能体开发 用 SDK 搭建智能体并验证最小示例。
+openai-docs OpenAI_文档 从官方文档查找首次接入 API 和使用 Codex 的入门信息。
+github GitHub 查询仓库、议题、提交和拉取请求。
+#办公文档
+documents Word_文档 编辑和排版 Word 文档，检查标题、表格和分页。
+pdf PDF_工具 提取 PDF 内容、生成文档并核对页面布局。
+presentations 演示文稿 制作汇报 PPT，梳理每页结论、图表和讲述顺序。
+spreadsheets Excel_表格 清洗 Excel 数据，编写公式，汇总指标并制作图表。
+excel-live-control Excel_实时编辑 操作已打开的 Excel 工作簿，按指定区域更新数据。
+template-creator 模板技能 创建或更新可复用的个人 Codex 产物模板技能。
+writing-guidelines 写作规范 按 Vercel 写作指南精简文档和产品文案。
+#视觉创作
+imagegen 图像生成 根据描述生成或编辑图片、海报和产品素材。
+visualize 数据可视化 用图表、流程图或交互示意图解释数据和关系。
+canvas 交互画布 在对话旁创建可以直接操作的 React 应用。
+#效率工具
+skill-manager 技能管家 核对本机技能和插件，按任务推荐工具组合和使用示例。
+skill-creator 技能编写 创建或更新 SKILL.md，检查触发条件与目录结构。
+skill-installer 技能安装 从指定来源查找和安装 Codex 技能。
+writing-skills 技能测试 编写技能说明并用实际场景检验触发效果。
+create-skill 新建技能 将常用任务整理为可重复调用的技能。
+automate 定时自动化 创建周期性提醒、定时检查或报告。
+loop 循环检查 在当前会话按间隔检查任务状态。
+goal 目标管理 设置可验收的目标并持续跟进。
+create-hook 创建钩子 配置指定事件触发的自动操作。
+create-rule 行为规则 编写适用于指定项目的长期协作规则。
+create-subagent 自定义智能体 为专门任务定义职责、工具和输出格式。
+migrate-to-skills 迁移技能 将已有规则和命令整理为技能。
+new-repo 新建仓库 准备托管仓库并检查初次推送的范围。
+onboard Codex_入门 根据工作习惯了解 Codex 的基础操作。
+origin Origin_CLI 检查 Codex 托管仓库工具的安装与连接。
+rename-chat 对话命名 根据当前主题生成简短标题。
+share 项目分享 准备项目备份或共享方案，发布前核对内容。
+shell 终端命令 仅在明确输入 /shell 时按原样执行后面的命令。
+statusline 状态栏 自定义终端状态栏的显示内容。
+create-statusline 创建状态栏 生成命令行状态栏方案。
+update-cli-config CLI_设置 检查和调整 Codex 命令行配置。
+update-cursor-settings 编辑器设置 修改编辑器的字体、主题和工作区偏好。
+computer-use 电脑操作 通过可见界面操作浏览器或本机应用。
+cua_repl 界面交互 通过电脑操作工具读取界面和执行交互。
+node_repl Node_交互环境 在可持续运行的 JavaScript 环境中计算和处理数据。
+codex_app Codex_桌面 操作桌面应用内的会话和自动化功能。
+#安全审查
+codex-security Codex_Security 整理已知安全问题、修复证据和验证结果。
+review-security 安全复核 复核已有安全意见和代码加固措施。
+assess-patch-risk 补丁风险 评估已有补丁的兼容性和回归风险。
+attack-path-analysis 风险路径 对应风险路径分析阶段。此处仅整理已有防护与整改记录。
+check-skills 技能审查 安装前检查技能文件、依赖和权限，评估数据访问范围。
+cloud-findings 云端记录 汇总已有云端安全记录。
+deep-security-scan 多轮安全审查 对应多轮审查流程。此处仅提供已有报告的比较模板。
+define-security-policy 安全策略 整理项目安全要求和处理流程。
+finding-discovery 候选记录 对应候选问题发现阶段。此处仅整理已经提供的记录。
+fix-finding 问题修复 为已确认问题制定最小修复计划。
+propose-security-hardening 安全加固 针对现有配置提出防护改进建议。
+publish-findings 导入报告 将已有扫描器或持续集成的发现记录导入本地工作台。
+resolve-dependency-alert 依赖告警 处理已知依赖告警并验证升级兼容性。
+security-diff-scan 变更安全审查 对应提交或补丁范围的审查。此处仅提供既有记录的整理模板。
+security-scan 项目安全审查 对应项目或指定路径的安全审查。此处仅提供已有报告的整理模板。
+threat-model 威胁建模 整理资产、信任边界与防护要求。
+threat-model-visualize 安全边界图 将已有威胁模型转为数据流与信任边界图。
+track-findings 跟踪问题 跟踪已知问题的修复进度。
+triage-finding 问题分级 根据已有证据安排修复顺序。
+validation 证据核对 核对已有记录的证据与结论。
+verify-fix 修复验证 用回归测试验证已知问题的修复。
+vulnerability-writeup 安全记录 编写脱敏的修复说明和影响摘要。
+#效率工具
+plan 任务规划 通过提问明确任务目标和取舍，整理决策与待确认事项。
+#编程开发
+rea REA 梳理自有软件的功能结构和版本变化。
+reverse-engineer-anything 软件行为分析 结合授权材料解释软件模块职责和行为差异。
+#AI 模型
+transformers Hugging_Face_Transformers 使用本地预训练模型推理，通过 BGE 中文向量模型按语义搜索句子和文档。
+#编程开发
+scrapling-official Scrapling_网页采集 使用 Python 提取公开网页数据、渲染动态列表，编写支持分页和断点续采的爬虫。
+scrapling Scrapling_MCP 从指定网页提取正文、链接与结构化字段，适合直接在对话中获取数据。
